@@ -1,0 +1,32 @@
+[
+  {
+    "icon": "Blog",
+    "name": "GitHub",
+    "link": "https://github.com/Carmin-Lab"
+  },
+  {
+    "icon": "Fire",
+    "name": "CardioMind",
+    "link": "https://github.com/Carmin-Lab/CardioMind-AILab.github.io"
+  },
+  {
+    "icon": "LaptopCode",
+    "name": "病历评测",
+    "link": "https://github.com/Carmin-Lab/medical-record-eval-skill"
+  },
+  {
+    "icon": "Book",
+    "name": "安全发布",
+    "link": "https://github.com/Carmin-Lab/github-safe-publish"
+  },
+  {
+    "icon": "Compass",
+    "name": "个人档案",
+    "link": "https://github.com/Carmin-Lab/yirong-CEO"
+  },
+  {
+    "icon": "Cloud",
+    "name": "国科大",
+    "link": "https://www.ucas.ac.cn/"
+  }
+]
