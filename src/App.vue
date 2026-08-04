@@ -226,15 +226,15 @@ onBeforeUnmount(() => {
     }
   }
   @media (max-width: 390px) {
-    overflow-x: auto;
+    overflow-x: hidden;
     .container {
-      width: 391px;
+      width: 100%;
     }
     .menu {
-      left: 167.5px; // 391px * 0.5 - 28px
+      left: calc(50% - 28px);
     }
     .f-ter {
-      width: 391px;
+      width: 100%;
     }
     @media (min-height: 721px) {
       overflow-y: hidden;

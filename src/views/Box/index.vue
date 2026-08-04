@@ -21,9 +21,8 @@
       />
     </transition>
     <div class="content">
-      <!-- 可在此处自定义任意内容 -->
-      <TimeCapsule />
       <MoreContent />
+      <TimeCapsule />
     </div>
   </div>
 </template>
@@ -81,6 +80,8 @@ const closeShow = ref(false);
     padding: 30px;
     width: 100%;
     height: 100%;
+    gap: 20px;
+    overflow-y: auto;
   }
 }
 </style>
